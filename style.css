@@ -1,0 +1,177 @@
+
+:root {
+    --primary-yellow: #FFD700;
+    --primary-black: #1a1a1a;
+    --dark-gray: #3d3d3d;
+}
+
+body {
+    background-color: var(--primary-black);
+    color: white;
+}
+
+.navbar-custom {
+    background-color: var(--primary-black) !important;
+    border-bottom: 2px solid var(--primary-yellow);
+}
+
+.navbar-brand {
+    color: var(--primary-yellow) !important;
+    font-weight: bold;
+    font-size: 1.8rem;
+}
+
+.navbar-nav .nav-link {
+    color: white !important;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--primary-yellow) !important;
+}
+
+.btn-yellow {
+    background-color: var(--primary-yellow);
+    border-color: var(--primary-yellow);
+    color: var(--primary-black);
+    font-weight: bold;
+}
+
+.btn-yellow:hover {
+    background-color: #e6c200;
+    border-color: #e6c200;
+    color: var(--primary-black);
+}
+
+.btn-outline-yellow {
+    border-color: var(--primary-yellow);
+    color: var(--primary-yellow);
+}
+
+.btn-outline-yellow:hover {
+    background-color: var(--primary-yellow);
+    color: var(--primary-black);
+}
+
+.hero-section {
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800"><rect fill="%23333" width="1200" height="800"/><circle fill="%23FFD700" cx="200" cy="200" r="50" opacity="0.3"/><circle fill="%23FFD700" cx="800" cy="400" r="30" opacity="0.2"/><circle fill="%23FFD700" cx="1000" cy="100" r="40" opacity="0.3"/></svg>');
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.card-custom {
+    background-color: var(--dark-gray);
+    border: 1px solid var(--primary-yellow);
+    transition: transform 0.3s;
+}
+
+.card-custom:hover {
+    transform: translateY(-5px);
+    border-color: var(--primary-yellow);
+    box-shadow: 0 8px 16px rgba(255, 215, 0, 0.3);
+}
+
+.section-title {
+    color: var(--primary-yellow);
+    font-weight: bold;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.dropdown-menu {
+    background-color: var(--dark-gray);
+    border: 1px solid var(--primary-yellow);
+}
+
+.dropdown-item {
+    color: white;
+}
+
+.dropdown-item:hover {
+    background-color: var(--primary-yellow);
+    color: var(--primary-black);
+}
+
+.carousel-item img {
+    height: 400px;
+    object-fit: cover;
+    filter: brightness(0.7);
+}
+
+.carousel-caption {
+    background-color: rgba(0,0,0,0.7);
+    padding: 20px;
+    border-radius: 10px;
+}
+
+footer {
+    background-color: var(--dark-gray);
+    border-top: 2px solid var(--primary-yellow);
+}
+
+.feature-icon {
+    font-size: 3rem;
+    color: var(--primary-yellow);
+    margin-bottom: 1rem;
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 80vh;
+    }
+    
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+    
+    .carousel-item img {
+        height: 250px;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.btn, .card, .nav-link {
+    transition: all 0.3s ease;
+}
+
+.card-custom .card-body {
+    transition: all 0.3s ease;
+}
+
+.btn-outline-yellow i {
+    transition: transform 0.3s ease;
+}
+
+.btn-outline-yellow:hover i {
+    transform: scale(1.1);
+}
+
+.text-yellow {
+    color: var(--primary-yellow) !important;
+}
+
+.bg-dark-custom {
+    background-color: var(--dark-gray) !important;
+}
+
+.border-yellow {
+    border-color: var(--primary-yellow) !important;
+}
+
+.btn:focus,
+.nav-link:focus,
+.dropdown-item:focus {
+    outline: 2px solid var(--primary-yellow);
+    outline-offset: 2px;
+}
+
+.text-muted {
+    color: #cccccc !important;
+}
